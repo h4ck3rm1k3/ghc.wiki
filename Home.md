@@ -3,6 +3,7 @@ Welcome to my personal ghc wiki!
 I will try and document some of the ghc functions I find interesting and arcane.
 
 [[HsDumpAst]] ast dumper
+
 [[ppr]] pretty printer
 
 [[occName]] 
@@ -11,6 +12,7 @@ from ghc/compiler/basicTypes/OccName.hs
 https://hackage.haskell.org/package/ghc-8.2.1/docs/src/OccName.html#occName
 
 [[Match]] Foo Foo Foo Foo 
+
 [[PlaceHolder]]
     -- https://github.com/ghc/ghc/blob/8e6ec0fa7431b0454b09c0011a615f0845df1198/compiler/hsSyn/PlaceHolder.hs#L31
 
@@ -100,41 +102,75 @@ https://github.com/ghc/ghc/blob/aeb4bd958439515e02e6f8f9bb22cf84f7cd7d75/compile
     -- https://github.com/ghc/ghc/blob/7a74f5053fa0972b8ce191f7492e1692f09c2e1d/compiler/basicTypes/DataCon.hs#L520
 
 [[NoLocationInfo]] Foo
+
 [[FastString]]
+
 [[Source]] (String, String, String)
+
 [[VarPat]] Foo
+
 [[ModuleName]] String 
+
 [[ANothing]]
+
 [[AJust]] Foo
+
 [[CheckSource]] Foo Foo
+
 [[EmptyArray]]
+
 [[SomeArray]] [Foo]
+
 [[PrefixCon]] Foo
+
 [[HsVar]] Foo
+
 [[ConDeclH98 ]] Foo Foo Foo Foo Foo
+
 [[DataType]]
+
 [[DataDecl]] Foo Foo Foo Foo Foo Foo
+
 [[HsDataDefn]] Foo Foo Foo Foo Foo Foo
+
 [[HsQTvs]] Foo Foo Foo
+
 [[TyClD]] Foo
 
 [[Exact]] Foo
+
 [[ConPatIn]] Foo Foo
+
 [[ImportDecl]] Foo Foo Foo Bool Bool Bool Bool Foo Foo
+
 [[HsPar]] Foo
+
 [[HsApp]] Foo Foo
+
 [[HsTyVar]] Foo Foo
+
 [[NotPromoted]]
+
 [[HsParTy]] Foo
+
 [[HsAppsTy]] Foo
+
 [[HsAppPrefix]] Foo
+
 [[HsTupleTy]] Foo Foo
+
 [[HsBoxedOrConstraintTuple ]]
+
 [[HsListTy]] Foo
+
 [[HsDerivingClause]] Foo Foo
+
 [[HsIB]] Foo Foo Foo
+
 [[ExplicitList]] Foo Foo Foo
+
 [[NoSourceText]]
+
 [[Show]]
 
 from python code
