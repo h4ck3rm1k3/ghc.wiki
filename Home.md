@@ -104,7 +104,6 @@ https://github.com/ghc/ghc/blob/7a74f5053fa0972b8ce191f7492e1692f09c2e1d/compile
 
 [[FastString]]
 
-[[Source]] (String, String, String)
 
 [[VarPat]] Foo
 
@@ -174,3 +173,4 @@ https://github.com/ghc/ghc/blob/7a74f5053fa0972b8ce191f7492e1692f09c2e1d/compile
 
 from python code
 [[GHCPrimName]] (String, String,String,String)
+[[Source]] (String, String, String)
