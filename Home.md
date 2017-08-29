@@ -172,5 +172,9 @@ https://github.com/ghc/ghc/blob/7a74f5053fa0972b8ce191f7492e1692f09c2e1d/compile
 [[Show]]
 
 from python code
+https://github.com/h4ck3rm1k3/gcc-ontology/blob/master/tests/parseast.py
 [[GHCPrimName]] (String, String,String,String)
 [[Source]] (String, String, String)
+
+Classes here
+https://github.com/h4ck3rm1k3/gcc-ontology/blob/master/tests/FakeAst.hs
